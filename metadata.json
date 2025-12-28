@@ -1,0 +1,7 @@
+{
+  "name": "Molecular Grain Explorer",
+  "description": "A high-precision molecular composition analyzer for grains, providing detailed biochemical data on polyphenols, amino acids, and bioactive compounds using the Gemini 3 Flash model.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
